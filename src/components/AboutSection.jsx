@@ -30,6 +30,7 @@ const TAB_DATA = [
                 <li>Python</li>
                 <li>Java</li>
                 <li>JavaScript/Typescript</li>
+                <li>C#</li>
                 <li>React.js / Next.js</li>
                 <li>React Native</li>
                 <li>Flutter</li>
@@ -64,6 +65,7 @@ const TAB_DATA = [
                 <li>SQL Essential Training</li>
                 <li>Learning Linux Shell Scripting</li>
                 <li>Learning Jenkins</li>
+                <li>.Net Full Stack Foundation</li>
             </ul>
         )
     },

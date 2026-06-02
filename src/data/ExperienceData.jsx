@@ -17,8 +17,9 @@ const ExperienceData = [
         title: "Software Developer",
         company: "Astriv Solutions",
         duration: "September 2025 - Present",
-        description: ["Responsible for the developement of the company's flagship product",
-            "Developed the frontend using Next.js and backend using Node.js and Supabase is being used as the database for the product"
+        description: ["Implemented the front-end of the company flagship product using Next.js and Tailwind.",
+            "Developed the backend of the product using Node.js and Supabase.", "Integrated Meta, Tiktok and Youtube APIs for social media account verification and fetching user data, follower demographics and content statistics for comprehensive analytics display.",
+            "Handled integration with Twilio to support user conversations, periodically running cron-jobs, integration with Payhere and Sampath Vishwa banking APIs for payment processing and product deployment"
         ],
         imgUrl: "images/work/flaire.png"
     },
