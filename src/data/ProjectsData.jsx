@@ -1,4 +1,16 @@
-const ProjectsData = [{
+const ProjectsData = [
+     {
+        id: 1,
+        title: "Research Assitant",
+        description: "A Chrome extention to summarize browser content, suggest more context and save notes", 
+        image:"images/projects/research_assistant/preview.png",
+        name: ["All", "Web"],
+        gitUrl:"https://github.com/NavodXDilshan/research-assistant.git",
+        previewUrl:"images/projects/research_assistant/preview.png",
+        tech:["Java","Spring Boot", "Gemini API", "HTML", "CSS", "JavaScript", "Chrome Extensions"]
+    },   
+    
+    {
         id: 1,
         title: "Wandernet",
         description: "A mobile application developed using Flutter to allow the users to plan their travels and generate travel routes based on their specific preferences and time constraints. Consists of a social media feed where the users are able to share their experiences for the others to keep track of those locations in a wishlist and generate routes from those saved locations", 

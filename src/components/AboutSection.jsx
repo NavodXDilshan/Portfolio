@@ -66,6 +66,8 @@ const TAB_DATA = [
                 <li>Learning Linux Shell Scripting</li>
                 <li>Learning Jenkins</li>
                 <li>.Net Full Stack Foundation</li>
+                <li>Backend Development for .Net Full Stack</li>
+                <li>Full-Stack React with Spring Boot</li>
             </ul>
         )
     },
@@ -82,7 +84,7 @@ const TAB_DATA = [
         <div className='mt-4 md:mt-0 text-left flex flex-col h-full'>
             <h2 className='text-4xl font-bold text-white mb-4'>About Me</h2>
             <p className='text-base lg:text-lg'>
-                I am a recent computer engineering graduate, with a deep passion 
+                I am a computer engineering graduate, with a deep passion 
                 for learning new technologies and driving innovation. I thrive in collaborative environments where diverse 
                 perspectives spark creativity and success. My key strengths include resilience, enabling me to overcome challenges, and rapid, effective 
                 learning, which keeps me ahead in a competitive field. I enjoy leading teams to achieve common goals, 
